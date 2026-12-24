@@ -37,4 +37,3 @@ jobs:
     timeout-minutes: 5
     steps:
       - run: echo fine
-# The first version.
